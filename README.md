@@ -1,0 +1,2 @@
+# Bang
+Bank játék szimulációja
